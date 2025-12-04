@@ -11,7 +11,6 @@ To get started, please use the links below or the sidebar on the right.
 *   **[[Installation Guide]]**: Detailed instructions for setting up the project, both for regular users and for developers.
 *   **[[Usage Guide]]**: Examples of how to use the package, both from the command line and programmatically in your own code.
 *   **[[Project Architecture]]**: An explanation of the project's structure, why the `src`-layout was used, and the purpose of each key file.
-*   **[[Contributing]]**: Guidelines for how you can contribute to this project.
 
 ## Quick Links
 
